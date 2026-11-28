@@ -1,0 +1,15 @@
+# Declarative Noctalia shell config, sourced by the noctalia facade of
+# dentritic_test. Noctalia merges every *.toml in ~/.config/noctalia/,
+# but writes its UI choices (picker, panel) to settings.toml: this file
+# must never be named settings.toml.
+
+[wallpaper]
+# Stable symlink managed by Nix (see the noctalia facade)
+directory = "~/wallpapers"
+
+[wallpaper.automation]
+# Random wallpaper picked at shell startup (session start), then a new
+# random pick every 10 minutes, in sync across outputs.
+enabled = true
+order = "random"
+interval_seconds = 600
